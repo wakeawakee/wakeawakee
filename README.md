@@ -15,10 +15,10 @@
 
 ### 👨‍💻 About Me
 *   🎓 **Education:** Computer Engineer
-*   🎯 **Goal:** Transitioning into a SOC Analyst or Security Engineering role.
-*   🔭 **Working with:** Elastic SIEM, KQL, Windows Forensics, and Linux.
-*   ✨ **Exploring:** Incident Response, Network Traffic Analysis, and Blockchain Security.
-*   💬 **Ask me about:** Detection Engineering, Elastic Stack, and Smart Contracts.
+*   🎯 **Goal:** Transitioning into AI Security Engineering 
+*   🔭 **Working with:** Elastic SIEM, KQL, wazuh,docker and Linux.
+*   ✨ **Exploring:** Agentic AI,Automation
+  
 
 ---
 
