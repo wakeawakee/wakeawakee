@@ -16,7 +16,7 @@
 ### 👨‍💻 About Me
 *   🎓 **Education:** Computer Engineer
 *   🎯 **Goal:** Transitioning into AI Security Engineering 
-*   🔭 **Working with:** Elastic SIEM, KQL, wazuh,docker and Linux.
+*   🔭 **Working with:** AI Automation,CyberSecurity
 *   ✨ **Exploring:** Agentic AI,Automation
   
 
