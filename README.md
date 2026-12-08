@@ -1,13 +1,16 @@
-<h1 align="center">Hi 👋, I'm Shreejal Bist</h1>
+<h1 align="center">Hi 👋, I'm Shreejal Bista</h1>
 
 <h3 align="center">🛡️ Computer Engineer | Cybersecurity & Blockchain Enthusiast | Nepal</h3>
 
 <p align="center">
-  <a href="bistshree@gmail.com">
+  <a href="mailto:bistshree@gmail.com">
     <img alt="Email" src="https://img.shields.io/badge/Email-Contact%20Me-005571?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/shreejal-bist-187a3a347" target="_blank">
+  <a href="https://www.linkedin.com/in/shreejalbista/" target="_blank">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://shreejalbista.pages.dev" target="_blank">
+    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-shreejalbista.pages.dev-38BDF8?style=for-the-badge&logo=cloudflare&logoColor=white" />
   </a>
 </p>
 
